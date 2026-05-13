@@ -1,0 +1,1024 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260513215717CQ5GG6</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260513215717IB2YJ9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Descubrimos nuestra localidad.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Conocemos los lugares más importantes de Vera mediante herramientas digitales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana Rosa Salcedo Chinchilla</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>En este proyecto conocemos los lugares más importantes de Vera mediante herramientas digitales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778696425471</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778689783475-lna607k3r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689783475-lna607k3r</odePageId>
+      <odeBlockId>block-1778690030205-a4rs9fhzx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689783475-lna607k3r</odePageId>
+          <odeBlockId>block-1778690030205-a4rs9fhzx</odeBlockId>
+          <odeIdeviceId>idevice-1778690030203-xr17vkchh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><strong>DESCUBRIMOS NUESTRA LOCALIDAD</strong></h1>
+<p><br /></p>
+<p>Conocemos Vera (Almería) a través de la investigación y las herramientas digitales.</p>
+<p><strong>Curso:</strong> 3º de Educación Primaria</p>
+<p><strong>Áreas implicadas :</strong><br />1.Conocimiento del Medio: investigación del entorno y conocimiento de la localidad.<br />2.Lengua Castellana: comprensión lectora, selección de información y expresión oral.<br />3.Educación Artística: elaboración visual de presentaciones digitales.</p>
+<p>En este proyecto nos convertiremos en pequeños exploradores digitales para descubrir lugares importantes de Vera, investigar sobre ellos y compartir nuestros descubrimientos mediante presentaciones digitales realizadas con Canva.</p>
+<figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/pexels-emilio-sanchez-hernandez-285921208-15970386.jpg" width="1366" height="905" alt="" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>Autoria: Emilio Sánchez  Fuente: Pexels</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778690030203-xr17vkchh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><strong>DESCUBRIMOS NUESTRA LOCALIDAD</strong></h1>\n<p><br /></p>\n<p>Conocemos Vera (Almería) a través de la investigación y las herramientas digitales.</p>\n<p><strong>Curso:</strong> 3º de Educación Primaria</p>\n<p><strong>Áreas implicadas :</strong><br />1.Conocimiento del Medio: investigación del entorno y conocimiento de la localidad.<br />2.Lengua Castellana: comprensión lectora, selección de información y expresión oral.<br />3.Educación Artística: elaboración visual de presentaciones digitales.</p>\n<p>En este proyecto nos convertiremos en pequeños exploradores digitales para descubrir lugares importantes de Vera, investigar sobre ellos y compartir nuestros descubrimientos mediante presentaciones digitales realizadas con Canva.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/pexels-emilio-sanchez-hernandez-285921208-15970386.jpg\" width=\"1366\" height=\"905\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>Autoria: Emilio Sánchez  Fuente: Pexels</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689790875-1tywvl70k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689790875-1tywvl70k</odePageId>
+      <odeBlockId>block-1778690784359-c00slj8kj</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689790875-1tywvl70k</odePageId>
+          <odeBlockId>block-1778690784359-c00slj8kj</odeBlockId>
+          <odeIdeviceId>idevice-1778690784357-udpcb1s58</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El proyecto “Descubrimos nuestra localidad” se centra en el conocimiento del entorno cercano del alumnado, concretamente en el descubrimiento y estudio de lugares significativos de Vera (Almería).</p>
+<p style="text-align: justify;">El alumnado investigará espacios relevantes del municipio, como plazas, parques, edificios emblemáticos, monumentos o lugares de interés social y cultural.</p>
+<p style="text-align: justify;">Posteriormente elaborará una presentación digital que expondrá oralmente ante el grupo clase.</p>
+<p style="text-align: justify;">La temática ha sido seleccionada por el interés y motivación que despierta en el alumnado el aprendizaje relacionado con experiencias cercanas y significativas.</p>
+<p style="text-align: justify;">Se organiza de forma progresiva:</p>
+<p style="text-align: justify;"><br />1.Sesiones iniciales: introducción al proyecto y trabajo de alfabetización digital<br />básica.<br />2.Sesiones intermedias: investigación guiada y elaboración del producto digital.<br />3.Sesiones finales: preparación y realización de exposiciones orales, así como<br />evaluación del proceso y del producto final.</p>
+<p>De manera más visual nuestro proyecto consiste-https://bubbl.us/ODkyMDE0My82NTQyNjQwLzNkYjEzNmM2ODFjYTNmYzMxMGZhOGE5YzI3N2UyY2I30</p>
+<p> </p>
+<figure class="exe-figure position-center"><img src="{{context_path}}/content/resources/mceclip3.png" />
+<figcaption class="figcaption"><span class="author">Autoría:Ana Rosa Salcedo Chinchilla</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778690784357-udpcb1s58","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El proyecto “Descubrimos nuestra localidad” se centra en el conocimiento del entorno cercano del alumnado, concretamente en el descubrimiento y estudio de lugares significativos de Vera (Almería).</p>\n<p style=\"text-align: justify;\">El alumnado investigará espacios relevantes del municipio, como plazas, parques, edificios emblemáticos, monumentos o lugares de interés social y cultural.</p>\n<p style=\"text-align: justify;\">Posteriormente elaborará una presentación digital que expondrá oralmente ante el grupo clase.</p>\n<p style=\"text-align: justify;\">La temática ha sido seleccionada por el interés y motivación que despierta en el alumnado el aprendizaje relacionado con experiencias cercanas y significativas.</p>\n<p style=\"text-align: justify;\">Se organiza de forma progresiva:</p>\n<p style=\"text-align: justify;\"><br />1.Sesiones iniciales: introducción al proyecto y trabajo de alfabetización digital<br />básica.<br />2.Sesiones intermedias: investigación guiada y elaboración del producto digital.<br />3.Sesiones finales: preparación y realización de exposiciones orales, así como<br />evaluación del proceso y del producto final.</p>\n<p>De manera más visual nuestro proyecto consiste-https://bubbl.us/ODkyMDE0My82NTQyNjQwLzNkYjEzNmM2ODFjYTNmYzMxMGZhOGE5YzI3N2UyY2I30</p>\n<p> </p>\n<figure class=\"exe-figure position-center\"><img src=\"{{context_path}}/content/resources/mceclip3.png\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Autoría:Ana Rosa Salcedo Chinchilla</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778689790875-1tywvl70k</odePageId>
+      <odeBlockId>block-1778691008697-roe9lcw2p</odeBlockId>
+      <blockName>Herramienta utilizada</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689790875-1tywvl70k</odePageId>
+          <odeBlockId>block-1778691008697-roe9lcw2p</odeBlockId>
+          <odeIdeviceId>idevice-1778691008696-wjhp4t0hj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Herramienta digital utilizada: Canva</p>
+<p>Canva es una herramienta muy versátil que permite crear presentaciones visuales de forma intuitiva, combinando imágenes, texto y diseños atractivos sin necesidad de tener conocimientos previos. Además, se adapta muy bien al alumnado de 3º de Primaria, ya que su interfaz es sencilla, visual y fácil de manejar, lo que favorece que vayan ganando autonomía poco a poco. Por otro lado, considero que facilita el trabajo cooperativo, ya que pueden trabajar en pequeños grupos compartiendo ideas y construyendo juntos el producto final. En cuanto al contexto del centro, al tratarse de una herramienta online y gratuita en su versión educativa, resulta accesible desde los dispositivos disponibles en el aula.</p>
+<p>En relación con la accesibilidad y la adaptación, se utilizarán plantillas sencillas y se proporcionarán tutoriales guiados para acompañar el proceso. También se organizará al alumnado en grupos heterogéneos para apoyar a quienes tengan menor competencia digital y se priorizará el uso de imágenes claras y textos breves para facilitar la comprensión.</p>
+<figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/pexels-mutecevvil-17681366.jpg" title="Canva" width="1366" height="2049" alt="" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>Autor: Ahmed | Fuente: Pexels | Licencia: Pexels License</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778691008696-wjhp4t0hj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Herramienta digital utilizada: Canva</p>\n<p>Canva es una herramienta muy versátil que permite crear presentaciones visuales de forma intuitiva, combinando imágenes, texto y diseños atractivos sin necesidad de tener conocimientos previos. Además, se adapta muy bien al alumnado de 3º de Primaria, ya que su interfaz es sencilla, visual y fácil de manejar, lo que favorece que vayan ganando autonomía poco a poco. Por otro lado, considero que facilita el trabajo cooperativo, ya que pueden trabajar en pequeños grupos compartiendo ideas y construyendo juntos el producto final. En cuanto al contexto del centro, al tratarse de una herramienta online y gratuita en su versión educativa, resulta accesible desde los dispositivos disponibles en el aula.</p>\n<p>En relación con la accesibilidad y la adaptación, se utilizarán plantillas sencillas y se proporcionarán tutoriales guiados para acompañar el proceso. También se organizará al alumnado en grupos heterogéneos para apoyar a quienes tengan menor competencia digital y se priorizará el uso de imágenes claras y textos breves para facilitar la comprensión.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/pexels-mutecevvil-17681366.jpg\" title=\"Canva\" width=\"1366\" height=\"2049\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>Autor: Ahmed | Fuente: Pexels | Licencia: Pexels License</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689798278-69kqsb3qx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro reto</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro reto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689798278-69kqsb3qx</odePageId>
+      <odeBlockId>block-1778691446679-hqc69s7g4</odeBlockId>
+      <blockName>Reto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689798278-69kqsb3qx</odePageId>
+          <odeBlockId>block-1778691446679-hqc69s7g4</odeBlockId>
+          <odeIdeviceId>idevice-1778691446677-p0fvot9ze</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nuestro reto final será investigar un lugar importante de Vera y crear una presentación digital utilizando Canva.</p>
+<p>Cada grupo deberá:</p>
+<p>- Buscar información.<br />- Seleccionar ideas importantes.<br />- Añadir imágenes.<br />- Diseñar diapositivas sencillas.<br />- Exponer oralmente el trabajo al resto de la clase.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778691446677-p0fvot9ze","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nuestro reto final será investigar un lugar importante de Vera y crear una presentación digital utilizando Canva.</p>\n<p>Cada grupo deberá:</p>\n<p>- Buscar información.<br />- Seleccionar ideas importantes.<br />- Añadir imágenes.<br />- Diseñar diapositivas sencillas.<br />- Exponer oralmente el trabajo al resto de la clase.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689814434-f7rqyp9k5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Exploradores digitales</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Exploradores digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689814434-f7rqyp9k5</odePageId>
+      <odeBlockId>block-1778692855164-uvjt5sw7p</odeBlockId>
+      <blockName>PADLET</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689814434-f7rqyp9k5</odePageId>
+          <odeBlockId>block-1778692855164-uvjt5sw7p</odeBlockId>
+          <odeIdeviceId>idevice-1778692855162-20hvcvgt5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p>Herramientas digitales para el profesorado:<a href="https://padlet.com/asalchi1706/herramientas-digitales-para-la-gestion-del-aula-en-educacion-vofamvor0xxollgr" title="">https://padlet.com/asalchi1706/herramientas-digitales-para-la-gestion-del-aula-en-educacion-vofamvor0xxollgr</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692855162-20hvcvgt5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p>Herramientas digitales para el profesorado:<a href=\"https://padlet.com/asalchi1706/herramientas-digitales-para-la-gestion-del-aula-en-educacion-vofamvor0xxollgr\" title=\"\">https://padlet.com/asalchi1706/herramientas-digitales-para-la-gestion-del-aula-en-educacion-vofamvor0xxollgr</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778689814434-f7rqyp9k5</odePageId>
+      <odeBlockId>block-1778692967844-dt7r19e4g</odeBlockId>
+      <blockName>SYMBALOO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689814434-f7rqyp9k5</odePageId>
+          <odeBlockId>block-1778692967844-dt7r19e4g</odeBlockId>
+          <odeIdeviceId>idevice-1778692967842-iesn01pp7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos digitales para investigar sobre Vera:<a href="https://www.symbaloo.com/mix/descubrimos-vera" title="">https://www.symbaloo.com/mix/descubrimos-vera</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692967842-iesn01pp7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos digitales para investigar sobre Vera:<a href=\"https://www.symbaloo.com/mix/descubrimos-vera\" title=\"\">https://www.symbaloo.com/mix/descubrimos-vera</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689828865-9b7lwyqul</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName> Diseñamos en Canva</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> Diseñamos en Canva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689828865-9b7lwyqul</odePageId>
+      <odeBlockId>block-1778693221825-2v2msskit</odeBlockId>
+      <blockName>¿Qué debe incluir la presentación?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689828865-9b7lwyqul</odePageId>
+          <odeBlockId>block-1778693221825-2v2msskit</odeBlockId>
+          <odeIdeviceId>idevice-1778693221823-tthnje5w0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ahora crearemos nuestra presentación digital utilizando Canva.</p>
+<p>Nuestra presentación deberá incluir:</p>
+<p>- Un título<br />- Imágenes del lugar investigado<br />- Información breve y clara<br />- Diseños atractivos<br />- Texto sencillo y ordenado</p>
+<p style="text-align: center;"><strong>¿Cómo hacer una presentación en Canva?</strong></p>
+<p><a href="https://www.youtube.com/watch?v=vE1mahEwDPQ&amp;t=73s" title="">https://www.youtube.com/watch?v=vE1mahEwDPQ&amp;t=73s</a></p>
+<p>Vídeo obtenido de YouTube.<br />Autoría: LupitaDarkAngel<br />Licencia: Creative Commons CC BY</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778693221823-tthnje5w0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ahora crearemos nuestra presentación digital utilizando Canva.</p>\n<p>Nuestra presentación deberá incluir:</p>\n<p>- Un título<br />- Imágenes del lugar investigado<br />- Información breve y clara<br />- Diseños atractivos<br />- Texto sencillo y ordenado</p>\n<p style=\"text-align: center;\"><strong>¿Cómo hacer una presentación en Canva?</strong></p>\n<p><a href=\"https://www.youtube.com/watch?v=vE1mahEwDPQ&amp;t=73s\" title=\"\">https://www.youtube.com/watch?v=vE1mahEwDPQ&amp;t=73s</a></p>\n<p>Vídeo obtenido de YouTube.<br />Autoría: LupitaDarkAngel<br />Licencia: Creative Commons CC BY</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689837216-os7so3ztd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName> Ensayamos la exposición</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> Ensayamos la exposición</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689837216-os7so3ztd</odePageId>
+      <odeBlockId>block-1778692038097-kskwkynh3</odeBlockId>
+      <blockName>Ensayo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689837216-os7so3ztd</odePageId>
+          <odeBlockId>block-1778692038097-kskwkynh3</odeBlockId>
+          <odeIdeviceId>idevice-1778692038095-4g5qpntuw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de exponer practicaremos nuestra presentación oral.</p>
+<p>Debemos:</p>
+<p>- Hablar despacio.<br />- Mirar al público.<br />- Explicar las ideas importantes.<br />- Participar todos los miembros del grupo.</p>
+<figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/pexels-katerina-holmes-5905505.jpg" width="1366" height="911" alt="" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>Autor: Katerina Holmes | Fuente: Pexels | </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692038095-4g5qpntuw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de exponer practicaremos nuestra presentación oral.</p>\n<p>Debemos:</p>\n<p>- Hablar despacio.<br />- Mirar al público.<br />- Explicar las ideas importantes.<br />- Participar todos los miembros del grupo.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/pexels-katerina-holmes-5905505.jpg\" width=\"1366\" height=\"911\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>Autor: Katerina Holmes | Fuente: Pexels | </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778689837216-os7so3ztd</odePageId>
+      <odeBlockId>block-1778693134818-ryjsqwm4d</odeBlockId>
+      <blockName>Exposición</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689837216-os7so3ztd</odePageId>
+          <odeBlockId>block-1778693134818-ryjsqwm4d</odeBlockId>
+          <odeIdeviceId>idevice-1778693134817-s8oveycid</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Cada grupo presentará su trabajo al resto de la clase utilizando la presentación realizada en Canva.</p>
+<p>Escucharemos con atención a nuestros compañeros y realizaremos preguntas sobre sus investigaciones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778693134817-s8oveycid","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cada grupo presentará su trabajo al resto de la clase utilizando la presentación realizada en Canva.</p>\n<p>Escucharemos con atención a nuestros compañeros y realizaremos preguntas sobre sus investigaciones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluamos nuestro aprendizaje</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluamos nuestro aprendizaje</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+      <odeBlockId>block-1778692202205-cpz0mav0m</odeBlockId>
+      <blockName>RÚBRICA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+          <odeBlockId>block-1778692202205-cpz0mav0m</odeBlockId>
+          <odeIdeviceId>idevice-1778692202204-jvyt6584j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La rúbrica permitirá evaluar:</p>
+<table border="1" style="width: 100%; height: 132px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 99.8549%; height: 33px;">La organización de la información.</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 99.8549%; height: 33px;">Creatividad</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 99.8549%; height: 33px;">Uso de Canva</td>
+</tr>
+<tr>
+<td style="width: 99.8549%;">La exposición oral.</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 99.8549%; height: 33px;">El trabajo cooperativo.</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<figure class="exe-figure position-center"><img src="{{context_path}}/content/resources/mceclip1.png" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>Autoría: Ana Rosa Salcedo Chinchilla</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692202204-jvyt6584j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La rúbrica permitirá evaluar:</p>\n<table border=\"1\" style=\"width: 100%; height: 132px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 99.8549%; height: 33px;\">La organización de la información.</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 99.8549%; height: 33px;\">Creatividad</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 99.8549%; height: 33px;\">Uso de Canva</td>\n</tr>\n<tr>\n<td style=\"width: 99.8549%;\">La exposición oral.</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 99.8549%; height: 33px;\">El trabajo cooperativo.</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<figure class=\"exe-figure position-center\"><img src=\"{{context_path}}/content/resources/mceclip1.png\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>Autoría: Ana Rosa Salcedo Chinchilla</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+      <odeBlockId>block-1778692476100-sfzc5t2hm</odeBlockId>
+      <blockName>DIANA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+          <odeBlockId>block-1778692476100-sfzc5t2hm</odeBlockId>
+          <odeIdeviceId>idevice-1778692476098-ngnxmq3cs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La diana de autoevaluación se realiza una vez finalizada la exposición del proyecto. Su finalidad es que el alumnado reflexione sobre su propio proceso de aprendizaje y valore diferentes aspectos de su participación, como la implicación en el grupo, el uso de herramientas digitales, el aprendizaje adquirido y la seguridad a la hora de exponer. Los datos se obtendrán a partir de la autoevaluación del propio alumnado, que puntuará del 1 al 4 cada uno de los ítems propuestos. Esta información permitirá conocer cómo perciben su propio trabajo y su grado de implicación en el proyecto, sirviendo como complemento a la evaluación del docente. En cuanto a las posibles variables, puede darse el caso de que algunos alumnos sobrevaloren o infravaloren su trabajo debido a la falta de experiencia en la autoevaluación. Por ello, se acompañará el proceso con una explicación previa y ejemplos claros para ayudarles a realizar una valoración lo más ajustada posible a su realidad.<br /></p>
+<p><a href="https://view.genially.com/69fa1fbe55df44a785f81dc0" title="">https://view.genially.com/69fa1fbe55df44a785f81dc0</a></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692476098-ngnxmq3cs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La diana de autoevaluación se realiza una vez finalizada la exposición del proyecto. Su finalidad es que el alumnado reflexione sobre su propio proceso de aprendizaje y valore diferentes aspectos de su participación, como la implicación en el grupo, el uso de herramientas digitales, el aprendizaje adquirido y la seguridad a la hora de exponer. Los datos se obtendrán a partir de la autoevaluación del propio alumnado, que puntuará del 1 al 4 cada uno de los ítems propuestos. Esta información permitirá conocer cómo perciben su propio trabajo y su grado de implicación en el proyecto, sirviendo como complemento a la evaluación del docente. En cuanto a las posibles variables, puede darse el caso de que algunos alumnos sobrevaloren o infravaloren su trabajo debido a la falta de experiencia en la autoevaluación. Por ello, se acompañará el proceso con una explicación previa y ejemplos claros para ayudarles a realizar una valoración lo más ajustada posible a su realidad.<br /></p>\n<p><a href=\"https://view.genially.com/69fa1fbe55df44a785f81dc0\" title=\"\">https://view.genially.com/69fa1fbe55df44a785f81dc0</a></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+      <odeBlockId>block-1778692591775-cbi16rvdo</odeBlockId>
+      <blockName>LISTA DE COTEJO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689853569-cb3iiu7xq</odePageId>
+          <odeBlockId>block-1778692591775-cbi16rvdo</odeBlockId>
+          <odeIdeviceId>idevice-1778692591773-cr9gfhfda</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La lista de cotejo la emplearé a lo largo de todo el desarrollo del proyecto, permitiendo a mí como docente realizar una observación continua del trabajo del alumnado. A través de este instrumento evaluaré aspectos como la participación activa, la búsqueda de información, la selección de ideas clave, el trabajo cooperativo y el uso responsable de los recursos digitales.Los datos se obtendrán mediante la observación sistemática durante las distintas sesiones, registrando de forma sencilla la presencia o ausencia de cada criterio. Esta información me permitirá hacer un seguimiento del proceso de aprendizaje y detectar posibles necesidades de apoyo o refuerzo.Respecto a las variables que pueden influir en su aplicación, se tendrá en cuenta que el comportamiento del alumnado puede variar según el día, el tipo de actividad o la dinámica del grupo. Por ello, la observación se realizará de manera continuada y en diferentes momentos del proyecto, con el fin de obtener una visión más objetiva y global del desempeño del alumnado.</p>
+<p><a href="https://view.genially.com/69fa23b289482bc945d3c804" title="">https://view.genially.com/69fa23b289482bc945d3c804</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778692591773-cr9gfhfda","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La lista de cotejo la emplearé a lo largo de todo el desarrollo del proyecto, permitiendo a mí como docente realizar una observación continua del trabajo del alumnado. A través de este instrumento evaluaré aspectos como la participación activa, la búsqueda de información, la selección de ideas clave, el trabajo cooperativo y el uso responsable de los recursos digitales.Los datos se obtendrán mediante la observación sistemática durante las distintas sesiones, registrando de forma sencilla la presencia o ausencia de cada criterio. Esta información me permitirá hacer un seguimiento del proceso de aprendizaje y detectar posibles necesidades de apoyo o refuerzo.Respecto a las variables que pueden influir en su aplicación, se tendrá en cuenta que el comportamiento del alumnado puede variar según el día, el tipo de actividad o la dinámica del grupo. Por ello, la observación se realizará de manera continuada y en diferentes momentos del proyecto, con el fin de obtener una visión más objetiva y global del desempeño del alumnado.</p>\n<p><a href=\"https://view.genially.com/69fa23b289482bc945d3c804\" title=\"\">https://view.genially.com/69fa23b289482bc945d3c804</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689860815-hgrf5fxi0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689860815-hgrf5fxi0</odePageId>
+      <odeBlockId>block-1778691684907-s3wr9s9em</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689860815-hgrf5fxi0</odePageId>
+          <odeBlockId>block-1778691684907-s3wr9s9em</odeBlockId>
+          <odeIdeviceId>idevice-1778691684904-c8ngve5so</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Curso: 3º de Educación Primaria</p>
+<p>Metodología:<br />- Aprendizaje Basado en Proyectos<br />- Trabajo cooperativo<br />- Investigación guiada</p>
+<p>Herramienta digital: Canva</p>
+<p>Atención a la diversidad:<br />- Grupos heterogéneos<br />- Apoyos visuales<br />- Tutoriales guiados<br />- Textos sencillos<br />- Acompañamiento individualizado</p>
+<p>DUA:<br />- Diferentes formas de representación<br />- Uso de imágenes y apoyos visuales<br />- Participación activa<br />- Expresión oral y digital</p>
+<p><strong>TAREAS Y CRITERIOS DE EVALUACIÓN ASOCIADOS</strong></p>
+<table border="1" style="width: 100%; height: 231px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">TAREA</td>
+<td style="width: 49.9258%; height: 33px;">CRITERIO</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">¿Qué sabemos de Vera?</td>
+<td style="width: 49.9258%; height: 33px;">CMN.2.1.a</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">Exploradores digitales</td>
+<td style="width: 49.9258%; height: 33px;">LCL.6.1.a</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">Detectives de información</td>
+<td style="width: 49.9258%; height: 33px;">CMN.2.2.a</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">Diseñamos en Canva</td>
+<td style="width: 49.9258%; height: 33px;">EAR.3.1.a</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">Ensayamos la exposición</td>
+<td style="width: 49.9258%; height: 33px;">LCL.3.1.a</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 49.9258%; height: 33px;">Presentamos nuestro trabajo</td>
+<td style="width: 49.9258%; height: 33px;">LCL.6.2.a</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Documento más detallado en el siguiente enlace-<a href="https://docs.google.com/document/d/1iFRdtfCW70C1fU4Pd7N6aM--Gn3_w-i9nqrVDY28Vqs/edit?usp=sharing" title="">https://docs.google.com/document/d/1iFRdtfCW70C1fU4Pd7N6aM--Gn3_w-i9nqrVDY28Vqs/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778691684904-c8ngve5so","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Curso: 3º de Educación Primaria</p>\n<p>Metodología:<br />- Aprendizaje Basado en Proyectos<br />- Trabajo cooperativo<br />- Investigación guiada</p>\n<p>Herramienta digital: Canva</p>\n<p>Atención a la diversidad:<br />- Grupos heterogéneos<br />- Apoyos visuales<br />- Tutoriales guiados<br />- Textos sencillos<br />- Acompañamiento individualizado</p>\n<p>DUA:<br />- Diferentes formas de representación<br />- Uso de imágenes y apoyos visuales<br />- Participación activa<br />- Expresión oral y digital</p>\n<p><strong>TAREAS Y CRITERIOS DE EVALUACIÓN ASOCIADOS</strong></p>\n<table border=\"1\" style=\"width: 100%; height: 231px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">TAREA</td>\n<td style=\"width: 49.9258%; height: 33px;\">CRITERIO</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">¿Qué sabemos de Vera?</td>\n<td style=\"width: 49.9258%; height: 33px;\">CMN.2.1.a</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">Exploradores digitales</td>\n<td style=\"width: 49.9258%; height: 33px;\">LCL.6.1.a</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">Detectives de información</td>\n<td style=\"width: 49.9258%; height: 33px;\">CMN.2.2.a</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">Diseñamos en Canva</td>\n<td style=\"width: 49.9258%; height: 33px;\">EAR.3.1.a</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">Ensayamos la exposición</td>\n<td style=\"width: 49.9258%; height: 33px;\">LCL.3.1.a</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 49.9258%; height: 33px;\">Presentamos nuestro trabajo</td>\n<td style=\"width: 49.9258%; height: 33px;\">LCL.6.2.a</td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<p>Documento más detallado en el siguiente enlace-<a href=\"https://docs.google.com/document/d/1iFRdtfCW70C1fU4Pd7N6aM--Gn3_w-i9nqrVDY28Vqs/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1iFRdtfCW70C1fU4Pd7N6aM--Gn3_w-i9nqrVDY28Vqs/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689869810-0i9ishmyf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y ciudadanía digital</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689869810-0i9ishmyf</odePageId>
+      <odeBlockId>block-1778691636728-ol2wsvh60</odeBlockId>
+      <blockName>Protección de datos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689869810-0i9ishmyf</odePageId>
+          <odeBlockId>block-1778691636728-ol2wsvh60</odeBlockId>
+          <odeIdeviceId>idevice-1778691636727-4q3gyos9i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>01. Navega por Internet de forma segura</p>
+<p>- Usa solo enlaces facilitados por la maestra.<br />- No entres en páginas desconocidas.<br />- No descargues archivos sin permiso.<br />- Pregunta si tienes dudas.</p>
+<p>02. Usa imágenes y textos correctamente</p>
+<p>- Usa imágenes libres.<br />- No copies textos completos.<br />- Escribe con tus propias palabras.<br />- Indica las fuentes utilizadas.</p>
+<p>03. Trabaja en equipo de forma responsable</p>
+<p>- Respeta las ideas de tus compañeros.<br />- Comparte el dispositivo con cuidado.<br />- Ayuda a quien lo necesite.</p>
+<p>04. Protege tus datos personales</p>
+<p>NO debes incluir:</p>
+<p>- Dirección<br />- Teléfono<br />- Contraseñas<br />- Ubicación en tiempo real</p>
+<p>Todo lo que publicamos deja huella digital.</p>
+<p>05. Derechos digitales </p>
+<p>Derecho a navegar de forma segura.<br />Derecho a proteger tu privacidad.<br />Derecho a pedir ayuda si algo te incomoda online.<br />Derecho a ser respetado/a en Internet.</p>
+<p></p>
+<p><a href="https://canva.link/gnakw0udq73f19t" title="">https://canva.link/gnakw0udq73f19t</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778691636727-4q3gyos9i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>01. Navega por Internet de forma segura</p>\n<p>- Usa solo enlaces facilitados por la maestra.<br />- No entres en páginas desconocidas.<br />- No descargues archivos sin permiso.<br />- Pregunta si tienes dudas.</p>\n<p>02. Usa imágenes y textos correctamente</p>\n<p>- Usa imágenes libres.<br />- No copies textos completos.<br />- Escribe con tus propias palabras.<br />- Indica las fuentes utilizadas.</p>\n<p>03. Trabaja en equipo de forma responsable</p>\n<p>- Respeta las ideas de tus compañeros.<br />- Comparte el dispositivo con cuidado.<br />- Ayuda a quien lo necesite.</p>\n<p>04. Protege tus datos personales</p>\n<p>NO debes incluir:</p>\n<p>- Dirección<br />- Teléfono<br />- Contraseñas<br />- Ubicación en tiempo real</p>\n<p>Todo lo que publicamos deja huella digital.</p>\n<p>05. Derechos digitales </p>\n<p>Derecho a navegar de forma segura.<br />Derecho a proteger tu privacidad.<br />Derecho a pedir ayuda si algo te incomoda online.<br />Derecho a ser respetado/a en Internet.</p>\n<p></p>\n<p><a href=\"https://canva.link/gnakw0udq73f19t\" title=\"\">https://canva.link/gnakw0udq73f19t</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778689878658-3q0sfg38i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778689878658-3q0sfg38i</odePageId>
+      <odeBlockId>block-1778691918072-o83jp19q2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778689878658-3q0sfg38i</odePageId>
+          <odeBlockId>block-1778691918072-o83jp19q2</odeBlockId>
+          <odeIdeviceId>idevice-1778691918070-r7v6km32v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autora:<br />Ana Rosa Salcedo Chinchila</p>
+<p>Título:<br />Descubrimos nuestra localidad</p>
+<p>Descripción:<br />Proyecto educativo para 3º de Primaria realizado con eXeLearning.</p>
+<p>Herramientas utilizadas:<br />- Canva<br />- Padlet<br />- Symbaloo<br />- eXeLearning</p>
+<p>Licencia:<br />Creative Commons BY-SA</p>
+<p>Imágenes:<br />Pixabay y Pexels.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778691918070-r7v6km32v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autora:<br />Ana Rosa Salcedo Chinchila</p>\n<p>Título:<br />Descubrimos nuestra localidad</p>\n<p>Descripción:<br />Proyecto educativo para 3º de Primaria realizado con eXeLearning.</p>\n<p>Herramientas utilizadas:<br />- Canva<br />- Padlet<br />- Symbaloo<br />- eXeLearning</p>\n<p>Licencia:<br />Creative Commons BY-SA</p>\n<p>Imágenes:<br />Pixabay y Pexels.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
